@@ -1,0 +1,6 @@
+aiogram>=3.10
+curl_cffi
+kurigram
+tgcrypto
+python-dotenv
+Pillow
